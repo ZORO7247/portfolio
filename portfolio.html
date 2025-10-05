@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asadulla Hussain Shaik - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" href="Favicon.svg" type="image/svg+xml" />
+</head>
+<body data-theme="light"> 
+
+    <header class="main-header">
+        <div class="container">
+            <a href="#hero" class="logo">Asadulla</a>
+            <nav class="main-nav">
+                <a href="#projects" class="nav-link">Work</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <p class="greeting">Hello, I'm Asadulla,</p>
+                <h1>
+                    A <span class="highlight typing-text" id="typewriter">Dedicated CS Student</span>
+                    eager to learn and build.
+                </h1>
+                <p class="intro-text">
+                    Currently pursuing a degree at Scaler School of Technology, Bangalore. Driven by curiosity and a passion for creating efficient solutions.
+                </p>
+                <a href="#projects" class="btn primary-btn scroll-to">View Coursework & Projects</a>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-box" style="--angle: -8deg;">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>First Year</h3>
+                    <p>Scaler School of Technology</p>
+                </div>
+                <div class="stat-box" style="--angle: 2deg;">
+                    <i class="fas fa-code"></i>
+                    <h3>Foundational</h3>
+                    <p>Skills in Java, Python & SQL</p>
+                </div>
+                <div class="stat-box" style="--angle: 12deg;">
+                    <i class="fas fa-flask"></i>
+                    <h3>Seeking</h3>
+                    <p>Open-Source Contributions & Internships</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="projects" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">My Coursework & Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-img">01</div>
+                    <div class="project-info">
+                        <h3>Basic Calculator </h3>
+                        <p class="project-tech">Python, Basic Algorithms</p>
+                        <p>Developed a command-line calculator, focusing on fundamental Python syntax and arithmetic operations. </p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">02</div>
+                    <div class="project-info">
+                        <h3>Calendar </h3>
+                        <p class="project-tech">Python, Tkinter</p>
+                        <p>A clean, user-friendly Calendar application built using Python and the Tkinter (or PyQt/Kivy) GUI library.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">03</div>
+                    <div class="project-info">
+                        <h3>Simple Web Page </h3>
+                        <p class="project-tech">HTML5, CSS3</p>
+                        <p>A static webpage exploring layout principles, Flexbox, and basic styling for modern browsers.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <a href="#" class="btn primary-btn">Explore All Projects <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">About Asadulla</h2>
+            <div class="about-content">
+                <p>Hello! I'm Asadulla Hussain Shaik, a passionate first-year student at Scaler School of Technology, Bangalore. My journey into technology began with a fascination for how software impacts the world around us. I am eager to dive deep into computer science principles and gain hands-on experience in various domains.</p>
+                <p>Currently, I'm building a strong foundation in Java, Python, and SQL. I believe in continuous learning and actively look for opportunities to apply my theoretical knowledge to practical problems. My goal is to grow into a skilled software engineer, contributing to innovative projects that make a real difference.</p>
+                <div class="about-info">
+                    <ul>
+                        <li><strong>Name:</strong> Asadulla Hussain Shaik</li>
+                        <li><strong>University:</strong> Scaler School of Technology, Bangalore</li>
+                        <li><strong>Major:</strong> Computer Science</li>
+                        <li><strong>Email:</strong> <a href="mailto:asadthelegend7@gmail.com">asadthelegend7@gmail.com</a></li>
+                        <li><strong>Interests:</strong> Coding Challenges, Basketball, Football</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-intro">I'm always open to new learning opportunities, collaborations, and conversations about technology. Feel free to connect!</p>
+            <div class="contact-content">
+                <form action="FORM_SUBMISSION_URL" method="POST" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="6" placeholder="Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn primary-btn">Send Message</button>
+                </form>
+                <div class="contact-details">
+                    <h3>Let's Connect</h3>
+                    <ul>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:asadthelegend7@gmail.com">asadthelegend7@gmail.com</a></li>
+                        <li><i class="fas fa-map-marker-alt"></i> Bangalore, India</li>
+                    </ul>
+                    <div class="social-icons">
+                        <a href="https://www.linkedin.com/in/asadulla-hussain-a6981737b/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin fa-2x"></i></a>
+                        <a href="https://github.com/ZORO7247" target="_blank" aria-label="GitHub"><i class="fab fa-github fa-2x"></i></a>
+                        <a href="https://x.com/55870Asadulla" target="_blank" aria-label="Twitter"><i class="fab fa-twitter fa-2x"></i></a>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p>&copy; 2025 Asadulla Hussain Shaik. All rights reserved. Designed with <i class="fas fa-heart"></i></p>
+        </div>
+    </footer>
+</body>
+</html>
